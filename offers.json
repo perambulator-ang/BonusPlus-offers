@@ -206,5 +206,52 @@
         "M6"
       ]
     ]
+  },
+  {
+    "id": "erste700_202612",
+    "bank": "Erste",
+    "title": "Konto Smart – do 700 zł na dobry początek",
+    "from": "2026-12-01",
+    "until": "2027-01-31",
+    "cutoff": "2024-12-01",
+    "bonus": 700,
+    "url": "https://www.erste.pl/_fileserver/item/1529371",
+    "apply": "https://www.erste.pl/ws-konto-smart-all",
+    "info": "Podaj datę wniosku. Limit 40 000 osób. Wymogi: 18+, obywatelstwo polskie, zamieszkanie w Polsce, ważny dowód i pełna zdolność do czynności prawnych. Od 01.12.2024 do umowy bez konta osobistego w PLN (także wspólnego) w Erste lub dawnym Santander Bank Polska. Wyklucza posiadanie Erste online w okresie naboru. Złóż wniosek i zawrzyj umowę o Konto Smart z kartą debetową i Erste online na stronie banku lub w aplikacji przed logowaniem. Podaj aktywny telefon i e-mail, zaakceptuj promocję, regulamin, marketing telefoniczny i elektroniczny oraz EKK. Bez sprzeciwu marketingowego.",
+    "reward": "Przez 4 miesiące po miesiącu wniosku: 150 zł za każdy miesiąc z kompletem zadań, niezależnie od pozostałych. Dodatkowe 100 zł za 4/4. Wypłata do 25. dnia kolejnego miesiąca, dodatkowa z ostatnią. Do wypłaty utrzymaj aktywne konto, kartę, Erste online, zgody i brak sprzeciwu. Wpływy bez gotówki i przelewów z własnych kont osobistych w Erste. Zakupy w PLN bez przelewów na telefon, gotówki i hazardu. Dla kart odpada m.in. Revolut, DiPocket i Curve.",
+    "tasks": [
+      [
+        "Wpływy na Konto Smart",
+        2000,
+        "zł",
+        "M1",
+        "",
+        4
+      ],
+      [
+        "Zakupy kartą debetową lub BLIKIEM w PLN",
+        300,
+        "zł",
+        "M1",
+        "sum",
+        4
+      ],
+      [
+        "Wpłata na wybrany cel w usłudze Moje Cele",
+        100,
+        "zł",
+        "M1",
+        "",
+        4
+      ],
+      [
+        "Logowanie do aplikacji Erste",
+        1,
+        "",
+        "M1",
+        "",
+        4
+      ]
+    ]
   }
 ]
