@@ -1,0 +1,210 @@
+[
+  {
+    "id": "ing26",
+    "bank": "ING",
+    "title": "Konta pełne korzyści",
+    "from": "2026-11-26",
+    "until": "2027-01-21",
+    "cutoff": "2025-10-28",
+    "bonus": 800,
+    "url": "https://www.ing.pl/_fileserver/item/knjfh8w",
+    "apply": "https://www.ing.pl/",
+    "info": "Wniosek w Moje ING przed logowaniem. Konto w Planie z OKO i kartą. Bez konta, współwłasności ani pełnomocnictwa od 28.10.2025 do 25.11.2026. Podaj datę wniosku.",
+    "reward": "Go 100 zł, More/Extra/Max 200 zł i Onet Premium na rok. Po przyznaniu I nagrody do 6 × 100 zł. Płatności muszą być rozliczone.",
+    "tasks": [
+      [
+        "Zgody marketingowe i profilowanie",
+        1,
+        "",
+        "+14"
+      ],
+      [
+        "Miesiące z wpływami min. 3000 zł",
+        2,
+        "",
+        "2027-02-28"
+      ],
+      [
+        "Karta lub BLIK",
+        500,
+        "zł",
+        "2027-02-28",
+        "sum"
+      ],
+      [
+        "Saldo OKO min. 600 zł przez dzień",
+        1,
+        "",
+        "2027-02-28"
+      ],
+      [
+        "Wpływy",
+        3000,
+        "zł",
+        "2027-03-31",
+        "",
+        6
+      ],
+      [
+        "Płatności kartą lub BLIKIEM",
+        5,
+        "",
+        "2027-03-31",
+        "count",
+        6
+      ],
+      [
+        "Logowanie do Moje ING",
+        1,
+        "",
+        "2027-03-31",
+        "",
+        6
+      ],
+      [
+        "Przelew na telefon BLIK min. 5 zł",
+        1,
+        "",
+        "2027-03-31",
+        "",
+        6
+      ],
+      [
+        "Saldo OKO min. 600 zł przez dzień",
+        1,
+        "",
+        "2027-03-31",
+        "",
+        6
+      ]
+    ]
+  },
+  {
+    "id": "mill1500",
+    "bank": "Millennium",
+    "title": "Konto 360° · 18–25 lat",
+    "from": "2026-10-28",
+    "until": "2027-02-18",
+    "cutoff": "2023-01-01",
+    "bonus": 800,
+    "url": "https://www.bankmillennium.pl/delegate/managedfiles/146001/latest",
+    "apply": "https://www.bankmillennium.pl/",
+    "info": "Bez konta osobistego od 01.01.2023. Wybierz właściwy wariant wieku. Wymagane zgody marketingowe i otwarcie konta z kartą ścieżką z regulaminu. Możliwe wcześniejsze zakończenie.",
+    "reward": "200 zł za pierwsze 14 dni, 300 zł za aktywność. Dodatkowe 300 zł za spełnienie warunków II premii z wpływem wynagrodzenia lub świadczeń min. 1500 zł w 5 z 6 miesięcy. Portfel tylko stacjonarnie, karta również online.",
+    "tasks": [
+      [
+        "Wpływy",
+        1500,
+        "zł",
+        "+14"
+      ],
+      [
+        "Płatności portfelem w sklepie",
+        5,
+        "",
+        "+14",
+        "count"
+      ],
+      [
+        "Rejestracja telefonu do przelewów BLIK",
+        1,
+        "",
+        "+14"
+      ],
+      [
+        "Wpływy",
+        1500,
+        "zł",
+        "M1",
+        "",
+        6
+      ],
+      [
+        "Karta lub portfel",
+        1000,
+        "zł",
+        "M1",
+        "sum",
+        6
+      ],
+      [
+        "Utrzymanie rejestracji BLIK",
+        1,
+        "",
+        "M1",
+        "",
+        6
+      ],
+      [
+        "Miesiące z wynagrodzeniem i warunkami II premii",
+        5,
+        "",
+        "M6"
+      ]
+    ]
+  },
+  {
+    "id": "mill3000",
+    "bank": "Millennium",
+    "title": "Konto 360° · 26+",
+    "from": "2026-10-28",
+    "until": "2027-02-18",
+    "cutoff": "2023-01-01",
+    "bonus": 800,
+    "url": "https://www.bankmillennium.pl/delegate/managedfiles/146001/latest",
+    "apply": "https://www.bankmillennium.pl/",
+    "info": "Bez konta osobistego od 01.01.2023. Wybierz właściwy wariant wieku. Wymagane zgody marketingowe i otwarcie konta z kartą ścieżką z regulaminu. Możliwe wcześniejsze zakończenie.",
+    "reward": "200 zł za pierwsze 14 dni, 300 zł za aktywność. Dodatkowe 300 zł za spełnienie warunków II premii z wpływem wynagrodzenia lub świadczeń min. 3000 zł w 5 z 6 miesięcy. Portfel tylko stacjonarnie, karta również online.",
+    "tasks": [
+      [
+        "Wpływy",
+        3000,
+        "zł",
+        "+14"
+      ],
+      [
+        "Płatności portfelem w sklepie",
+        5,
+        "",
+        "+14",
+        "count"
+      ],
+      [
+        "Rejestracja telefonu do przelewów BLIK",
+        1,
+        "",
+        "+14"
+      ],
+      [
+        "Wpływy",
+        3000,
+        "zł",
+        "M1",
+        "",
+        6
+      ],
+      [
+        "Karta lub portfel",
+        1000,
+        "zł",
+        "M1",
+        "sum",
+        6
+      ],
+      [
+        "Utrzymanie rejestracji BLIK",
+        1,
+        "",
+        "M1",
+        "",
+        6
+      ],
+      [
+        "Miesiące z wynagrodzeniem i warunkami II premii",
+        5,
+        "",
+        "M6"
+      ]
+    ]
+  }
+]
